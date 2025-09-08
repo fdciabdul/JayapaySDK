@@ -1,0 +1,55 @@
+{
+    "name": "taqin/jayapay-sdk",
+    "description": "Professional PHP SDK for JayaPay payment gateway integration supporting fiat and digital currencies",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Taqin",
+            "email": "taqin@example.com",
+            "homepage": "https://github.com/taqin",
+            "role": "Developer"
+        }
+    ],
+    "keywords": [
+        "jayapay",
+        "payment",
+        "gateway",
+        "sdk",
+        "php",
+        "cryptocurrency",
+        "fiat",
+        "indonesia",
+        "api",
+        "rsa",
+        "signature"
+    ],
+    "homepage": "https://github.com/taqin/jayapay-sdk",
+    "support": {
+        "issues": "https://github.com/taqin/jayapay-sdk/issues",
+        "source": "https://github.com/taqin/jayapay-sdk"
+    },
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-openssl": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Taqin\\Jayapay\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Taqin\\Jayapay\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
